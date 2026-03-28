@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mundo Divertido</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive;
+      background: linear-gradient(45deg, #ff9a9e, #fad0c4, #fad0c4, #fbc2eb);
+      background-size: 400% 400%;
+      animation: gradient 10s ease infinite;
+      text-align: center;
+      color: #333;
+    }
+
+    @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    header {
+      padding: 30px;
+      font-size: 2em;
+    }
+
+    .card {
+      background: white;
+      margin: 20px auto;
+      padding: 20px;
+      width: 80%;
+      max-width: 500px;
+      border-radius: 20px;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #ff6f61;
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+      background: #ff3b2f;
+    }
+
+    .hidden {
+      display: none;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  🎉 Bem-vindo ao Mundo Divertido 🎈
+</header>
+
+<div class="card">
+  <h2>Curiosidade engraçada 😂</h2>
+  <p>sabe oque tem 50 pernas mas n anda??</p>
+  <button onclick="mostrar()">nao, oq?!</button>
+  <div id="extra" class="hidden">
+    <p>25 cadeirantes 😂</p>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Desafio rápido ⚡</h2>
+  <p>Clique no botão e veja uma surpresa!</p>
+  <button onclick="surpresa()">Clique aqui</button>
+</div>
+
+<script>
+  function mostrar() {
+    document.getElementById('extra').style.display = 'block';
+  }
+
+  function surpresa() {
+    alert('🎊 Você desbloqueou um sorriso! Continue assim! 😄');
+  }
+</script>
+
+</body>
+</html>
